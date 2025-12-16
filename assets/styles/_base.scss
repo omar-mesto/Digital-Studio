@@ -1,0 +1,8 @@
+@use './variables' as *;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: $bg-color;
+  color: $text-color;
+}

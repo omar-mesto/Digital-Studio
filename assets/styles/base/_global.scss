@@ -1,0 +1,7 @@
+@use '../abstracts/_variables.scss' as *;
+
+body {
+  background-color: $color-bg;
+  color: $color-text;
+  font-family: $font-main;
+}
