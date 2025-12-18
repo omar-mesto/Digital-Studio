@@ -1,9 +1,11 @@
-import { defineNuxtPlugin } from '#app'
-import { gsap } from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { defineNuxtPlugin } from 'nuxt/app'
+import gsap from 'gsap'
+import ScrollTrigger from 'gsap/ScrollTrigger'
 
-export default defineNuxtPlugin((nuxtApp) => {
+export default defineNuxtPlugin(() => {
   gsap.registerPlugin(ScrollTrigger)
-  nuxtApp.provide('gsap', gsap)
-  nuxtApp.provide('ScrollTrigger', ScrollTrigger)
+
+  ScrollTrigger.config({
+    autoRefreshEvents: 'visibilitychange,DOMContentLoaded,load'
+  })
 })
