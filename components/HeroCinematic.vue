@@ -5,23 +5,23 @@
     <div class="hero-overlay">
       <h1 class="hero-title">Digital Worlds <span>Reimagined</span></h1>
       <p class="hero-subtitle">An immersive experience powered by motion, light, and code.</p>
-      <button class="hero-btn">Enter the Experience</button>
+      <button class="hero-btn" aria-label="Explore our services">Enter the Experience</button>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
-import { createCinematicScene } from '~/components/HeroScene'
-import { useCinematicAnimation } from '~/components/useCinematicAnimation'
+import { createCinematicScene } from './hero/HeroScene'
+import { useCinematicAnimation } from './hero/useCinematicAnimation'
 
 const canvas = ref<HTMLCanvasElement | null>(null)
 
 onMounted(() => {
   if (!canvas.value) return
 
-  const { scene, camera, composer, animate } = createCinematicScene(canvas.value)
-  useCinematicAnimation(scene, camera)
+  const { camera, animate } = createCinematicScene(canvas.value)
+  useCinematicAnimation(camera)
 
   animate()
 })
