@@ -1,15 +1,7 @@
 @use './abstracts/_variables.scss' as *;
 @use './abstracts/_mixins.scss' as *;
-@use './abstracts/_functions.scss' as *;
 
 @use './base/_reset.scss' as *;
 @use './base/_global.scss' as *;
-@use './base/_typography.scss' as *;
 
-@use './layout/_header.scss' as *;
-@use './layout/_footer.scss' as *;
-@use './layout/_grid.scss' as *;
-
-@use './components/_buttons.scss' as *;
-
-@use './pages/_home.scss' as *;
+@use './base/theme';
